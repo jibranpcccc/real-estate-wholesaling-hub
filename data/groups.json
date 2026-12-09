@@ -1,5 +1,24 @@
 [
   {
+    "id": "real-estate-wholesaling-hub-discord-17",
+    "title": "Finance & Cash Flow Real Estate Hub",
+    "platform": "Discord",
+    "category": "Cash Flow",
+    "memberCount": "65,000+ members",
+    "description": "Live financial analysis, cap rate calculators, cash-on-cash yield breakdowns, and deal underwriting.",
+    "joinUrl": "https://www.reddit.com/r/personalfinance/",
+    "tags": [
+      "cash-flow",
+      "underwriting",
+      "finance",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "real-estate-wholesaling-hub-discord-16",
     "title": "Wealth & Real Estate Syndicate",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -644,24 +663,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "real-estate-wholesaling-hub-discord-17",
-    "title": "Finance & Cash Flow Real Estate Hub",
-    "platform": "Discord",
-    "category": "Cash Flow",
-    "memberCount": "65,000+ members",
-    "description": "Live financial analysis, cap rate calculators, cash-on-cash yield breakdowns, and deal underwriting.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "cash-flow",
-      "underwriting",
-      "finance",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "real-estate-wholesaling-hub-discord-18",
