@@ -1,5 +1,24 @@
 [
   {
+    "id": "real-estate-wholesaling-hub-discord-20",
+    "title": "Wall Street & Real Estate REITS Hub",
+    "platform": "Discord",
+    "category": "Reits",
+    "memberCount": "110,000+ members",
+    "description": "Comparative discussions between public REITs, physical real estate yields, and debt instruments.",
+    "joinUrl": "https://discord.gg/stocks",
+    "tags": [
+      "reits",
+      "real-estate-debt",
+      "discord",
+      "yields"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "real-estate-wholesaling-hub-discord-19",
     "title": "Real Estate Entrepreneurs Syndicate",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -701,24 +720,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "real-estate-wholesaling-hub-discord-20",
-    "title": "Wall Street & Real Estate REITS Hub",
-    "platform": "Discord",
-    "category": "Reits",
-    "memberCount": "110,000+ members",
-    "description": "Comparative discussions between public REITs, physical real estate yields, and debt instruments.",
-    "joinUrl": "https://discord.gg/stocks",
-    "tags": [
-      "reits",
-      "real-estate-debt",
-      "discord",
-      "yields"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "real-estate-wholesaling-hub-telegram-21",
